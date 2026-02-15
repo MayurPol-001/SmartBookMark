@@ -1,0 +1,25 @@
+.main {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1400px;
+  height: 90vh;
+  display: flex;
+  overflow: hidden;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    height: 100vh;
+    flex-direction: column;
+    overflow-y: auto;
+    border-radius: 0;
+  }
+}
